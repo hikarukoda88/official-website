@@ -1,6 +1,6 @@
 # 香田ひかる オフィシャルウェブサイト
 
-GitHub Pages向けの1枚構成サイトです。公開先は https://hikarukoda88.github.io/official-website/ です。
+GitHub Pages向けの1枚構成サイトです。公開先は https://hikarukoda.com/ です。
 
 ## 更新と公開
 
@@ -22,4 +22,4 @@ GitHub Pages向けの1枚構成サイトです。公開先は https://hikarukoda
 仮原稿のラベルと検索エンジン向けnoindexを維持しています。内容確定後に、index.htmlのrobots設定とプレビュー表示を変更してください。
 写真は提供資料由来です。手書き素材の出典・ライセンスはpublic/handwriting-license.txtにあります。
 
-公開先のリポジトリ名を変える場合はvite.config.tsのbaseと、画像・文字素材のパス（/official-website/）、scripts/prerender.mjsの転送先を合わせて変更してください。
+独自ドメインはGitHub PagesのCustom domainでhikarukoda.comを指定します。DNSはお名前.comで管理します。

@@ -8,7 +8,7 @@ try{
  await writeFile('dist/.nojekyll','');
  for(const [route,hash] of Object.entries({story:'message',profile:'profile',vision:'vision',journal:'journal',contact:'contact',privacy:'privacy'})){
   await mkdir('dist/'+route,{recursive:true});
-  const target='/official-website/#'+hash;
+  const target='/#'+hash;
   await writeFile('dist/'+route+'/index.html','<!doctype html><html lang="ja"><meta charset="utf-8"><meta http-equiv="refresh" content="0;url='+target+'"><title>ページへ移動</title><a href="'+target+'">ページへ移動</a></html>');
  }
  console.log('Static HTML and legacy page redirects generated.');
