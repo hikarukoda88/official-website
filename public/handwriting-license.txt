@@ -1,0 +1,14 @@
+Opening handwriting / オープニング文字素材
+
+Uses KanjiVG, copyright (C) 2009/2010/2011 Ulrich Apel.
+Project: https://kanjivg.tagaini.net/
+Source: https://github.com/KanjiVG/kanjivg/tree/master/kanji
+Glyphs: 05e78, 0624b, 0306b, 065b0, 03057, 03044, 05149, 03092.
+
+The derived opening-handwriting.svg is licensed under Creative Commons
+Attribution-ShareAlike 3.0 Unported:
+https://creativecommons.org/licenses/by-sa/3.0/
+
+Changes: glyphs arranged into a phrase, styling and stroke animation added,
+stroke numbers and original layout metadata omitted. Stroke paths preserved.
+The adapted vector artwork is available at /opening-handwriting.svg.

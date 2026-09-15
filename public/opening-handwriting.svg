@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 935 120" width="935" height="120" role="img" aria-labelledby="title desc">
+<title id="title">幸手に、新しい光を</title>
+<desc id="desc">一画ずつ書き上がる手書き文字。KanjiVG, copyright Ulrich Apel, CC BY-SA 3.0. Adapted by arranging glyphs and adding animation.</desc>
+<!-- Uses KanjiVG: https://kanjivg.tagaini.net/ . Copyright 2009/2010/2011 Ulrich Apel. This adapted SVG is licensed CC BY-SA 3.0: https://creativecommons.org/licenses/by-sa/3.0/ -->
+<style>path{fill:none;stroke:#ffffff;stroke-width:6.2;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:1;stroke-dashoffset:1;animation:write .1s linear forwards}.new-light path{stroke:#ffdc19}@keyframes write{to{stroke-dashoffset:0}}@media(prefers-reduced-motion:reduce){path{animation:none;stroke-dashoffset:0}}</style>
+<g transform="translate(0,5)">
+<path d="M31.75,25.8c1.53,0.38,4.34,0.53,5.86,0.38C47.12,25.25,61,23.62,72.4,22.8c2.54-0.18,4.08,0.18,5.35,0.37" pathLength="1" style="animation-delay:0.1200s;animation-duration:0.0688s"/>
+<path d="M53.67,11c0.91,0.91,1.52,2.27,1.52,4.14c0,12.11-0.19,20.57-0.19,23.61" pathLength="1" style="animation-delay:0.1737s;animation-duration:0.0688s"/>
+<path d="M12.38,41.61c2.57,0.54,7.31,0.82,9.86,0.54c22.76-2.53,46.26-4.4,64.64-4.98c4.28-0.13,6.86,0.26,9,0.53" pathLength="1" style="animation-delay:0.2275s;animation-duration:0.0688s"/>
+<path d="M35.78,44.04c2.75,2.24,7.09,9.2,7.78,12.67" pathLength="1" style="animation-delay:0.2812s;animation-duration:0.0688s"/>
+<path d="M71.12,41.12c0.06,0.74-0.14,1.76-0.47,2.41c-1.53,2.97-3.78,8.07-7.09,11.43" pathLength="1" style="animation-delay:0.3350s;animation-duration:0.0688s"/>
+<path d="M22.88,60.48c2.25,0.52,4.87,0.64,7.44,0.38c9.92-1,34.23-2.99,48.46-3.5c2.27-0.08,5.16-0.12,7.35,0.33" pathLength="1" style="animation-delay:0.3887s;animation-duration:0.0688s"/>
+<path d="M30.88,75.15c1.72,0.46,4.9,0.61,6.61,0.46c11.13-0.98,22.88-1.98,34.48-2.66c2.87-0.17,4.6,0.22,6.04,0.45" pathLength="1" style="animation-delay:0.4425s;animation-duration:0.0688s"/>
+<path d="M54.56,60.5c0.85,0.85,1.04,2.12,1.04,3.83c0,3.42-0.12,19.17-0.12,29.67c0,2.15-0.04,3.91-0.06,5" pathLength="1" style="animation-delay:0.4962s;animation-duration:0.0688s"/>
+</g>
+<g transform="translate(110,5)">
+<path d="M61.48,11.5c0.02,1-0.61,1.88-1.67,2.9c-3.27,3.15-13.69,8.23-28.57,11.85" pathLength="1" style="animation-delay:0.5500s;animation-duration:0.0688s"/>
+<path d="M26.38,42.92c1.8,0.46,3.61,0.67,5.68,0.38C46,41.38,58.4,39,71.37,37.75c1.92-0.19,4.62-0.38,7.25,0.04" pathLength="1" style="animation-delay:0.6038s;animation-duration:0.0688s"/>
+<path d="M13.27,62.87c2.71,0.63,4.86,0.6,7.22,0.38c22.63-2.12,46.13-5.62,67.7-7c2.01-0.13,4.83,0,7.46,0.37" pathLength="1" style="animation-delay:0.6575s;animation-duration:0.0688s"/>
+<path d="M48.88,23.55C60.38,31,62.73,63.66,57.83,89.87c-2.08,11.13-8.64,2.34-9.89,1.17" pathLength="1" style="animation-delay:0.7112s;animation-duration:0.0688s"/>
+</g>
+<g transform="translate(220,5)">
+<path d="M24.53,22.75c1.25,1.5,1.62,3.75,1.12,6.38c-3,15.88-9,32.5-7.38,47.62c2.02,18.84,4.5,5.75,8.5-3.5" pathLength="1" style="animation-delay:0.7650s;animation-duration:0.0688s"/>
+<path d="M53.2,30.64c0.96,0.79,2.44,1.58,5.1,1.35c6.98-0.61,15.01-3.3,22.04-3.36c13.19-0.11,1.5,3.75-8.39,7.35" pathLength="1" style="animation-delay:0.8187s;animation-duration:0.0688s"/>
+<path d="M52.53,68c1.76,12.92,11.92,16.01,24.23,14.93c5.08-0.45,8.9-0.8,14.27-2.06" pathLength="1" style="animation-delay:0.8725s;animation-duration:0.0688s"/>
+</g><g transform="translate(330,5)"><path d="M17 75 Q26 80 29 87" pathLength="1" style="animation-delay:.9s;animation-duration:.06s"/></g>
+<g transform="translate(385,5)" class="new-light">
+<path d="M33.72,12.76c0.88,0.88,1.53,2.49,1.53,4.35c0,2.63,0.01,1.9,0.02,9.04" pathLength="1" style="animation-delay:0.9263s;animation-duration:0.0688s"/>
+<path d="M18.32,28.69c1.19,0.11,2.61,0.17,3.79,0.03c7.4-0.84,18.02-2.59,25.62-3.22c1.98-0.16,3.19-0.03,4.18,0.02" pathLength="1" style="animation-delay:0.9800s;animation-duration:0.0688s"/>
+<path d="M23.62,34.38c3.39,4.82,4.03,8.08,4.34,11.36" pathLength="1" style="animation-delay:1.0337s;animation-duration:0.0688s"/>
+<path d="M45.59,29.5c0.62,1.09,0.38,2.59-0.08,3.75c-1.65,4.12-4.74,10.59-5.88,12.61" pathLength="1" style="animation-delay:1.0875s;animation-duration:0.0688s"/>
+<path d="M14.17,50.95c1.78,0.27,3.57,0.27,5.34,0.05c7.96-1.02,21.06-2.74,29.12-3.36c1.96-0.15,3.91-0.03,5.87,0.11" pathLength="1" style="animation-delay:1.1412s;animation-duration:0.0688s"/>
+<path d="M16.76,63.42c0.83,0.22,3.05,0.44,5.23,0.18c8.88-1.09,17.01-2.34,26.08-3.01c2.2-0.16,2.76-0.23,4.13,0" pathLength="1" style="animation-delay:1.1950s;animation-duration:0.0688s"/>
+<path d="M34.38,51c1.12,1.12,1.5,2.75,1.5,4.22c0,1.31-0.15,24.25-0.25,34.78c-0.02,2.8-0.05,4.69-0.06,5" pathLength="1" style="animation-delay:1.2487s;animation-duration:0.0688s"/>
+<path d="M34.25,62.84c0,1.41-0.35,2.47-0.87,3.37c-4.25,7.45-12.94,17.12-19.63,21.04" pathLength="1" style="animation-delay:1.3025s;animation-duration:0.0688s"/>
+<path d="M39.25,68.5c4.71,2.98,7.9,5.97,9.49,8.43" pathLength="1" style="animation-delay:1.3563s;animation-duration:0.0688s"/>
+<path d="M82.74,17.44c-0.12,0.93-0.46,2.3-1.27,3.21C76.25,26.5,70.5,30.62,61.69,35.7" pathLength="1" style="animation-delay:1.4100s;animation-duration:0.0688s"/>
+<path d="M59.2,35.14c0.83,0.83,1.53,2.28,1.53,3.96c0,29.15-2.36,38.52-8.98,48.4" pathLength="1" style="animation-delay:1.4638s;animation-duration:0.0688s"/>
+<path d="M62.89,47.36c1.98-0.11,3.36-0.31,4.54-0.48c7.82-1.13,18.82-2.38,26.29-3.3c1.18-0.15,3.25-0.17,3.99,0" pathLength="1" style="animation-delay:1.5175s;animation-duration:0.0688s"/>
+<path d="M80.32,48.54c0.95,0.95,1.59,2.21,1.59,3.8c0,0.93,0.24,27.72,0.16,40.16c-0.02,2.33-0.04,4.17-0.06,5.25" pathLength="1" style="animation-delay:1.5713s;animation-duration:0.0688s"/>
+</g>
+<g transform="translate(495,5)" class="new-light">
+<path d="M39.12,17.5c1.25,3.12,0.93,6.74,0.38,10.25c-2.12,13.5-3,26.5-3,39.12c0,27.38,19.88,30.12,45.5,17.25" pathLength="1" style="animation-delay:1.6250s;animation-duration:0.0688s"/>
+</g>
+<g transform="translate(605,5)" class="new-light">
+<path d="M21.5,29.66c2.01,2.17,2.61,4.68,2.17,7.43c-3.09,19.16-1.03,32.01,7.93,41.45c6.12,6.45,6.26,3.14,7.04-5.21" pathLength="1" style="animation-delay:1.6787s;animation-duration:0.0688s"/>
+<path d="M72.96,36.51c9.44,8.05,17.79,18.82,18.41,33.83" pathLength="1" style="animation-delay:1.7325s;animation-duration:0.0688s"/>
+</g>
+<g transform="translate(715,5)" class="new-light">
+<path d="M51.72,15.37c1.14,1.14,1.93,3.06,1.93,5.27c0,6.12,0.05,20.6-0.03,26.62" pathLength="1" style="animation-delay:1.7862s;animation-duration:0.0688s"/>
+<path d="M26.5,26.25c4.01,2.63,10.36,10.84,11.37,14.94" pathLength="1" style="animation-delay:1.8400s;animation-duration:0.0688s"/>
+<path d="M77.5,20.5c0.06,0.86,0.01,1.7-0.21,2.54c-1.08,4.25-5.38,12.46-11.17,17.59" pathLength="1" style="animation-delay:1.8937s;animation-duration:0.0688s"/>
+<path d="M16.13,51.48c2.19,0.54,5,0.65,8.38,0.29c15.8-1.67,41.61-4.89,58.84-5.73c3.64-0.18,5.83,0.26,7.65,0.53" pathLength="1" style="animation-delay:1.9475s;animation-duration:0.0688s"/>
+<path d="M45.5,53.5c0.25,1.25,0.23,2.35-0.13,3.62C42.38,67.62,37.75,81.25,22,91.75" pathLength="1" style="animation-delay:2.0012s;animation-duration:0.0688s"/>
+<path d="M58.74,51.37c0.68,1.19,1.21,2.59,1.25,4.43c0.11,4.82-0.02,13.81-0.02,21.2c0,13,1.28,14.53,17.78,14.53c14.5,0,15.89-2.03,15.89-8.62" pathLength="1" style="animation-delay:2.0550s;animation-duration:0.0688s"/>
+</g>
+<g transform="translate(825,5)">
+<path d="M28.56,27.87c1.62,1.13,3.17,1.64,6.01,1.12c10.86-1.99,16.74-3.37,24.71-4.72c3.64-0.62,5.65-0.93,8.4-0.75" pathLength="1" style="animation-delay:2.1088s;animation-duration:0.0688s"/>
+<path d="M49.93,14.38c0.75,1,1.48,3.22,0.38,5.62c-4.62,10.12-10,20.75-17.12,30.25c-9.25,12.33-9.25,11.19,2.12,2.5c9-6.88,23.75-12.12,22.88,19.88" pathLength="1" style="animation-delay:2.1625s;animation-duration:0.0688s"/>
+<path d="M83.06,39.88c0.62,1.75,0,4-3,5.75c-3,1.75-49.62,24.16-44.75,38.25c3.28,9.48,17.93,9.12,29.98,7.75c4.48-0.51,9.15-1.12,12.4-1.75" pathLength="1" style="animation-delay:2.2163s;animation-duration:0.0688s"/>
+</g>
+</svg>
