@@ -208,12 +208,12 @@ footer div+div{margin-top:12px}
 .profile .career{min-width:0}
 .career-photos{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);gap:clamp(6px,1.5vw,12px);width:100%;max-width:680px;margin-top:20px}
 .career-photo,.career-photo-placeholder{display:block;min-width:0;aspect-ratio:1/1;border:1px solid rgba(16,38,63,.16);border-radius:6px;overflow:hidden;background:rgba(255,255,255,.6)}
-.career-photo{cursor:zoom-in}
+.career-photo{cursor:default}
 .career-photo img{display:block;width:100%;height:100%;object-fit:cover;object-position:50% 50%}
-.career-photo:focus-visible{outline:3px solid var(--green);outline-offset:3px}
+
 .career-photo-placeholder{border-style:dashed;background:rgba(255,255,255,.22)}
 @media(max-width:560px){.career-photos{gap:6px;margin-top:16px}}
-/* Keep the people inside the square thumbnail crop. Full images open on tap. */
+/* Keep the people inside the square thumbnail crop. Photos are display-only. */
 .career-photo img[src$="career-1988-childhood.jpg"]{object-position:50% 50%}
 .career-photo img[src$="career-1988-school.jpg"]{object-position:50% 50%}
 .career-photo img[src$="career-1988-baseball.jpg"]{object-position:50% 70%}
@@ -231,8 +231,8 @@ footer div+div{margin-top:12px}
 .profile-education li:not(:last-child):after{content:"";position:absolute;left:4px;top:calc(.7em + 8px);bottom:0;width:1px;background:rgba(33,107,96,.25)}
 .profile-education li:last-child{padding-bottom:0}
 .profile-note{font-size:.83rem;color:#49616e}
-.profile-affiliations{display:grid;gap:10px}
-.profile-affiliations li{padding:10px 14px;border-left:3px solid var(--mustard);background:rgba(255,255,255,.4)}
+.profile-affiliations{display:grid;gap:4px}
+.profile-affiliations li{padding:0;border:0;background:none}
 .profile-detail .profile-tags{margin:0}
 @media(max-width:560px){.profile-detail{grid-template-columns:minmax(0,1fr);gap:10px;padding:20px 0}.profile-detail dd{font-size:.9rem}.profile-details{margin-top:26px}}
 /* Isolated policy gallery; keep filters sticky within chapter 05. */
@@ -287,3 +287,40 @@ body.hero-visible .dot:not(.active){background:rgba(16,38,63,.4)}
  .hero-ribbons{width:100%;height:22%;opacity:.6;z-index:2}
 }
 @media(prefers-reduced-motion:reduce){#top .hero-bg{animation:none;transform:none}}
+
+/* Desktop retains the enlarged portrait. Mobile prioritizes its natural proportions. */
+@media(min-width:701px){
+ #top .portrait{transform:scale(1.25);transform-origin:right 18%}
+}
+@media(max-width:700px){
+ #top.hero{padding:calc(var(--header) + 8px) 22px 0;min-height:0}
+ #top .hero-grid{display:flex;flex-direction:column;align-items:stretch;gap:0;width:100%;height:auto;min-height:0}
+ #top .hero-bg{background-position:58% top}
+ #top:after{background:linear-gradient(180deg,rgba(255,254,248,.08) 0%,rgba(255,254,248,.16) 25%,rgba(255,254,248,.8) 53%,rgba(255,254,248,.97) 72%,#fffef8 100%)}
+ #top .portrait-wrap{position:relative;order:0;inset:auto;flex:none;display:flex;align-items:flex-end;justify-content:center;width:100%;height:clamp(360px,118vw,560px);max-height:none;overflow:visible;z-index:1}
+ #top .portrait{display:block;width:100%;height:100%;max-width:100%;object-fit:contain;object-position:center bottom;transform:none;filter:none;mask-image:linear-gradient(to bottom,black 0%,black 94%,transparent 100%);-webkit-mask-image:linear-gradient(to bottom,black 0%,black 94%,transparent 100%)}
+ #top .hero-copy{position:relative;order:1;inset:auto;flex:none;width:100%;min-width:0;padding:12px 0 42px;isolation:auto;z-index:3}
+ #top .hero-copy:before{content:none}
+ #top .eyebrow{font-size:.8125rem;letter-spacing:.13em;gap:10px;white-space:normal;margin-bottom:14px}
+ #top .eyebrow:before{width:28px;flex-shrink:0}
+ #top h1{font-size:clamp(2.25rem,10vw,4rem);line-height:1.22;letter-spacing:-.055em;margin-bottom:22px}
+ #top .lead{font-size:1.0625rem;line-height:1.85;max-width:none;overflow-wrap:normal}
+ #top .hero-name{font-size:1.5rem;letter-spacing:.08em;margin-top:24px}
+ #top .hero-name small{font-size:.75rem;line-height:1.7;letter-spacing:.06em;overflow-wrap:normal}
+ #top .hero-ribbons{width:100%;height:20%;opacity:.72;z-index:0}
+}
+/* Center the unblurred subject in the 2007 square thumbnails. */
+.career-photo img.career-photo-2007-group{object-position:9% 50%}
+.career-photo img.career-photo-2007-work{object-position:88% 50%}
+
+/* Keep the unblurred subject visible in the 2011 square thumbnails. */
+.career-photo img.career-photo-2011-1{object-position:50% 0%}
+.career-photo img.career-photo-2011-2{object-position:50% 0%}
+.career-photo img.career-photo-2011-3{object-position:0% 100%}
+
+/* Unadorned profile episodes: clear labels, comfortable reading space. */
+.profile-detail .profile-episodes{display:grid;gap:24px}
+.profile-episode{min-width:0}
+.profile-episode-title{display:block;font-size:1rem;font-weight:700;line-height:1.7;color:var(--navy)}
+.profile-episode-text{margin:6px 0 0;font-size:1rem;line-height:1.9;color:var(--ink);overflow-wrap:anywhere}
+@media(max-width:560px){.profile-detail .profile-episodes{gap:22px}}
