@@ -324,3 +324,54 @@ body.hero-visible .dot:not(.active){background:rgba(16,38,63,.4)}
 .profile-episode-title{display:block;font-size:1rem;font-weight:700;line-height:1.7;color:var(--navy)}
 .profile-episode-text{margin:6px 0 0;font-size:1rem;line-height:1.9;color:var(--ink);overflow-wrap:anywhere}
 @media(max-width:560px){.profile-detail .profile-episodes{gap:22px}}
+/* Subject-centered square crops for the 2016 career photos. */
+.career-photo img.career-photo-2016-1{object-position:100% 50%;transform:scale(1.3);transform-origin:100% 35%}
+.career-photo img.career-photo-2016-2{object-position:100% 50%;transform:scale(1.8);transform-origin:66% 65%}
+.career-photo img.career-photo-2016-3{object-position:56% 50%;transform:scale(1.3);transform-origin:52% 38%}
+/* Square crops for the 2019 career photos. */
+.career-photo img.career-photo-2019-1{object-position:100% 50%}
+.career-photo img.career-photo-2019-2{object-position:100% 50%}
+.career-photo img.career-photo-2019-3{object-position:85% 50%}
+
+/* Keep the speaker visible in the current career photos. */
+.career-photo img.career-photo-current-1{object-position:0% 50%;transform:scale(1.25);transform-origin:40% 30%}
+.career-photo img.career-photo-current-2{object-position:100% 50%;transform:scale(1.3);transform-origin:70% 65%}
+
+/* A quiet, scroll-paced reading chapter. All copy stays in normal document flow. */
+body:after{content:"";position:fixed;inset:0;z-index:40;background:#07101c;opacity:0;pointer-events:none;transition:opacity .8s ease}
+body.story-active:after{opacity:.96}
+#reason.story-section{z-index:41;display:block;background:#07101c;color:#fff;padding:100px var(--pad) 80px}
+.story-inner{width:min(760px,100%);margin-inline:auto}
+.story-intro{min-height:65svh;display:flex;flex-direction:column;justify-content:center;padding-block:40px 70px}
+#reason .eyebrow{color:var(--mustard)}
+#reason h2{font-size:clamp(2rem,4.5vw,4rem);line-height:1.5;letter-spacing:.02em}
+.story-hint{font-size:.875rem;line-height:1.8;color:#b8c3d1;margin-top:16px}
+.story-skip{align-self:flex-start;font-size:.875rem;color:#c5ced9;text-underline-offset:6px;padding-block:12px}
+.story-skip:focus-visible{outline:2px solid var(--mustard);outline-offset:5px}
+.story-beat{min-height:39svh;display:flex;align-items:center;padding-block:40px}
+.story-text{width:100%}
+.story-text p{font-size:clamp(1.0625rem,1.8vw,1.5rem);font-weight:500;line-height:2.15;letter-spacing:.04em;margin:0 0 1.3em;overflow-wrap:anywhere}
+.story-text p:last-child{margin-bottom:0}
+.story-beat:last-child .story-text p:last-child{font-weight:700;font-size:clamp(1.25rem,2.3vw,1.875rem);margin-top:2em}
+.story-enhanced .story-text{opacity:.22;transform:translateY(20px);transition:opacity .9s ease,transform .9s ease}
+.story-enhanced .story-beat.is-read .story-text{opacity:1;transform:none}
+body.story-active .site-head{color:#fff;background:linear-gradient(180deg,rgba(7,16,28,.98),rgba(7,16,28,.8),transparent)}
+html.story-reading{scroll-snap-type:none}
+@media(max-width:600px){
+ #reason.story-section{padding:80px 24px 60px}
+ .story-intro{min-height:60svh}
+ .story-beat{min-height:35svh;padding-block:28px}
+ .story-text p{line-height:2;font-size:1.0625rem;letter-spacing:.02em}
+}
+@media(prefers-reduced-motion:reduce){
+ body:after{transition:none}
+ .story-enhanced .story-text{opacity:1;transform:none;transition:none}
+ html{scroll-behavior:auto}
+}
+@media print{
+ body:after{display:none}
+ #reason.story-section{background:#fff;color:#000;padding:20px}
+ .story-intro,.story-beat{min-height:0;padding-block:16px}
+ .story-enhanced .story-text{opacity:1;transform:none}
+ .story-skip,.story-hint{display:none}
+}
